@@ -2,172 +2,336 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.barristerfayazalimetlo.com/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-ali-metlo-portrait.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo, Advocate High Court of Sindh</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-campaign-poster.webp</image:loc>
-        <image:title>Official campaign poster of Barrister Fayaz Ali Metlo for General Secretary, Karachi Bar Association Election 2026-27</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/kba-elections-2027-general-secretary-final-candidates-list.webp</image:loc>
-        <image:title>Karachi Bar Association final list of candidates, General Elections of KBA 2027: Barrister Fayaz Ali Metlo at Serial No. 1 for General Secretary</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-campaign-seal.webp</image:loc>
-        <image:title>Campaign seal of Barrister Fayaz Ali Metlo</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/sindh-high-court-karachi.webp</image:loc>
-        <image:title>Sindh High Court, Karachi</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/city-courts-karachi.webp</image:loc>
-        <image:title>City Courts, Karachi</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fuuast-gulshan-campus-karachi.webp</image:loc>
-        <image:title>FUUAST, Gulshan Campus, Karachi</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/bpp-law-school-london.webp</image:loc>
-        <image:title>BPP University Law School, London</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-adilcast-interview.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo on the AdilCast interview</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-speaking-fuuast.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo speaking at FUUAST, Karachi</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-campaign-event.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo speaking at a campaign event</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-bar-members.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo with senior members of the Karachi Bar</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-lal-lecture.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo lecturing at LAL Sovereign and Wisdom Academy</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-chamber-interview.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo giving an interview at his chamber</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-lincoln-podcast.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo on the Lincoln Law Podcast</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-adilcast.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo on the AdilCast podcast</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-struggle-voice.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo on Learn Advocacy with Legends</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-pecuniary.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo explaining pecuniary jurisdiction</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-fellow-advocates.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo standing with fellow advocates</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-ali-metlo-black-suit.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo in a black suit</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/ajrak-cloth.webp</image:loc>
-        <image:title>Traditional Sindhi Ajrak cloth</image:title>
-      </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-ali-metlo-portrait.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-campaign-seal.webp</image:loc>
+      <image:title>Campaign seal from the poster: Fayaz Ali Metlo with folded hands inside the words Our Aim, Rule of Law and Welfare of Bar</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/post-digital-interview-frame.webp</image:loc>
+      <image:title>A younger Fayaz Ali Metlo in suit and striped tie, from his early career</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/lincoln-podcast-speaking.webp</image:loc>
+      <image:title>The BPP University Law School building in London</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/struggle-voice-frame-1.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo in a black suit and tie</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/struggle-voice-frame-2.webp</image:loc>
+      <image:title>Portrait of Barrister Fayaz Ali Metlo in a black suit</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/constitution-lecture-frame.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo addressing law students from a podium at FUUAST</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-studio-podcast.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo speaking into a studio microphone on the Lincoln Law Podcast</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/law-students-interview.webp</image:loc>
+      <image:title>The Sindh High Court building in Karachi, where his chamber practises</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-ali-metlo-black-suit.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo in a black suit, white shirt and dark tie</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-bar-members.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo seated with senior members of the Karachi Bar</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-lal-lecture.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo lecturing at LAL Sovereign and Wisdom Academy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-chamber-interview.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo giving an interview at his chamber</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-lincoln-podcast.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo speaking on the Lincoln Law Podcast</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-adilcast.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo on the AdilCast podcast</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-struggle-voice.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo in conversation on Learn Advocacy with Legends</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-pecuniary.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo explaining pecuniary jurisdiction</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/gallery-fellow-advocates.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo standing with fellow advocates</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/ajrak-cloth.webp</image:loc>
+      <image:title>Traditional Sindhi Ajrak cloth with its red, blue and white pattern</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-office-interview.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo giving an interview in his chamber, law books behind him</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-fellow-advocates.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo speaking with fellow advocates</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-ali-metlo-interview.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo in conversation</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-lecture-podium.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo lecturing young lawyers from a podium</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-adilcast-frame.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo discussing fake and unqualified practitioners</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-lincoln-frame.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo speaking on the Lincoln Law Podcast</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-campaign-poster.webp</image:loc>
+      <image:title>Official campaign poster of Barrister Fayaz Ali Metlo, candidate for General Secretary, KBA Election 2026-27, framed by a red Ajrak border</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.barristerfayazalimetlo.com/about.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-ali-metlo-young-lawyer.webp</image:loc>
-        <image:title>A younger Fayaz Ali Metlo at Qaiser and Metlo Law Chambers</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/bpp-law-school-london.webp</image:loc>
-        <image:title>BPP University Law School, London</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fuuast-gulshan-campus-karachi.webp</image:loc>
-        <image:title>FUUAST, Gulshan Campus, Karachi</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/lal-academy-lecture.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo lecturing at LAL Sovereign and Wisdom Academy</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/lincoln-podcast-frame.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo on the Lincoln Law Podcast</image:title>
-      </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-ali-metlo-portrait.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/lincoln-podcast-frame.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo speaking on the Lincoln Law Podcast</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-ali-metlo-young-lawyer.webp</image:loc>
+      <image:title>A younger Fayaz Ali Metlo in suit and striped tie, the profile photograph on the Qaiser and Metlo Law Chambers website</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/bpp-law-school-london.webp</image:loc>
+      <image:title>The glass fronted BPP University Law School building in London, with its name on the entrance glass</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fuuast-gulshan-campus-karachi.webp</image:loc>
+      <image:title>The main building of the Federal Urdu University, Gulshan campus Karachi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/lal-academy-lecture.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo lecturing at LAL Sovereign and Wisdom Academy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-speaking-fuuast.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo speaking from a wooden podium to law students at the Federal Urdu University session in Karachi, his brief bag on the desk beside him</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-adilcast-interview.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo, in suit and tie at a studio microphone, being interviewed on the AdilCast podcast</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-lal-lecture-frame.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo lecturing at LAL Sovereign and Wisdom Academy</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.barristerfayazalimetlo.com/court-record.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/sindh-high-court-karachi.webp</image:loc>
-        <image:title>Sindh High Court, Karachi</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/city-courts-karachi.webp</image:loc>
-        <image:title>City Courts, Karachi</image:title>
-      </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-ali-metlo-portrait.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/sindh-high-court-karachi.webp</image:loc>
+      <image:title>The Sindh High Court building in Karachi, where Barrister Fayaz Ali Metlo regularly appears</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/city-courts-karachi.webp</image:loc>
+      <image:title>Advocates and litigants outside the City Courts Karachi, home of the Karachi Bar Association</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.barristerfayazalimetlo.com/videos.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/lawyers-gathering-karachi.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo with fellow advocates in Karachi</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-dargah-visit.webp</image:loc>
-        <image:title>Barrister Fayaz Ali Metlo visiting Dargah Syed Mohsan Shah</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-lincoln-law-podcast.webp</image:loc>
-        <image:title>Video: From ACCA to Barrister, Lincoln Law Podcast with Fayaz Ali Metlo</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-dargah-visit.webp</image:loc>
-        <image:title>Video: Barrister Fayaz Ali Metlo visiting Dargah Syed Mohsan Shah</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-mim-news-campaign.webp</image:loc>
-        <image:title>Video: MIM News coverage of Barrister Fayaz Ali Metlo campaign</image:title>
-      </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-ali-metlo-portrait.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-lincoln-law-podcast.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo, whose life and career story is told in the Lincoln Law podcast episode</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-struggle-voice.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo being interviewed at a studio microphone on the AdilCast podcast</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-justice-helpline.webp</image:loc>
+      <image:title>Advocates outside the City Courts in Karachi, where the Pak Alerts news clip was filmed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-sindh-history-podcast.webp</image:loc>
+      <image:title>Portrait of Barrister Fayaz Ali Metlo, the guest on The Post Digital podcast</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-aanch-news-interview.webp</image:loc>
+      <image:title>Portrait of Barrister Fayaz Ali Metlo, interviewed by AANCH NEWS about his candidacy</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-memon-news-transmission.webp</image:loc>
+      <image:title>City Courts Karachi, home of the Karachi Bar Association whose election transmission this is</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-order-news-city-court.webp</image:loc>
+      <image:title>City Courts Karachi, where the ORDER NEWS interview was filmed in front of his campaign banner</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-learn-advocacy-legends.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo in his QMLC profile photograph, from the years of the Struggle Voice conversations</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-law-students-lecture.webp</image:loc>
+      <image:title>The Sindh High Court building in Karachi, the court system whose money limits the lecture explains</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-constitution-lecture-fuuast.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo lecturing students from a podium in Karachi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-constitution-lecture-part-2.webp</image:loc>
+      <image:title>Portrait of Barrister Fayaz Ali Metlo, who delivered the second Constitution lecture</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-supreme-court-pecuniary.webp</image:loc>
+      <image:title>Portrait of Barrister Fayaz Ali Metlo, shown speaking among fellow lawyers in this early video</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-dargah-visit.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo with fellow visitors at Dargah Syed Mohsan Shah during its annual festival</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/video-mim-news-campaign.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo speaking at a campaign gathering in the MIM News short</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fuuast-lecture-frame.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo addressing law students from a podium at the Federal Urdu University session in Karachi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/event-lincoln-law-podcast.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo, the guest whose life and career story is told in the Lincoln Law podcast episode</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/event-struggle-voice.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo being interviewed at a studio microphone on the AdilCast podcast</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/event-fellow-lawyers.webp</image:loc>
+      <image:title>Advocates and litigants outside the City Courts in Karachi, where the Pak Alerts news clip was filmed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/event-sindh-history-podcast.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo speaking into a studio microphone during a podcast recording</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-campaign-event.webp</image:loc>
+      <image:title>Advocates and litigants outside the City Courts in Karachi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/event-aanch-news-interview.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo in a black suit during an interview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/event-city-court-interview.webp</image:loc>
+      <image:title>The historic City Courts building in Karachi, where the interview was filmed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/event-campaign-rally.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo speaking at a campaign event</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/event-classroom-lectures.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo lecturing students from a podium</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/event-supreme-court-pecuniary.webp</image:loc>
+      <image:title>The Sindh High Court building in Karachi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/event-dargah-visit.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo with fellow visitors at the Dargah</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/event-learn-advocacy-legends.webp</image:loc>
+      <image:title>A younger Fayaz Ali Metlo in suit and striped tie</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/lawyers-gathering-karachi.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo giving an interview</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-news-profile.webp</image:loc>
+      <image:title>The sandstone facade of the Sindh High Court in Karachi</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.barristerfayazalimetlo.com/election-2027.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/kba-elections-2027-general-secretary-final-candidates-list.webp</image:loc>
-        <image:title>Karachi Bar Association final list of candidates, General Elections of KBA 2027: Barrister Fayaz Ali Metlo at Serial No. 1 for General Secretary</image:title>
-      </image:image>
-      <image:image>
-        <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-campaign-poster.webp</image:loc>
-        <image:title>Official campaign poster of Barrister Fayaz Ali Metlo for General Secretary, Karachi Bar Association, KBA Elections 2027</image:title>
-      </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-ali-metlo-portrait.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/media-coverage-kba-elections.webp</image:loc>
+      <image:title>News graphic for the Karachi Bar Association elections on 19 December, showing Barrister Fayaz Ali Metlo and Muhammad Saeed Shahzad, with Sindhi text reporting an expected tough contest between them for the office of General Secretary</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/candidate-fayaz-metlo.webp</image:loc>
+      <image:title>Barrister Fayaz Ali Metlo, candidate for General Secretary, KBA Elections 2027</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/candidate-imran-aziz.webp</image:loc>
+      <image:title>Imran Aziz, candidate for General Secretary, KBA Elections 2027</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/candidate-masood-mandokhail.webp</image:loc>
+      <image:title>Muhammad Masood Khan Mandokhail, candidate for General Secretary, KBA Elections 2027</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/candidate-saeed-shahzad.webp</image:loc>
+      <image:title>Muhammad Saeed Shahzad, candidate for General Secretary, KBA Elections 2027</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/kba-elections-2027-general-secretary-final-candidates-list.webp</image:loc>
+      <image:title>Karachi Bar Association final list of candidates contesting the General Elections of KBA 2027 for General Secretary: Serial No. 1 Barrister Fayaz Ali Metlo with a red VOTE stamp, Serial No. 2 Imran Aziz, Serial No. 3 Muhammad Masood Khan Mandokhail, Serial No. 4 Muhammad Saeed Shahzad</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.barristerfayazalimetlo.com/assets/img/fayaz-metlo-campaign-poster.webp</image:loc>
+      <image:title>Official campaign poster of Barrister Fayaz Ali Metlo, candidate for General Secretary, Karachi Bar Association, KBA Elections 2027, framed by a red Ajrak border</image:title>
+    </image:image>
   </url>
 </urlset>
